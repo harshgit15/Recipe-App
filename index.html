@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe App</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Remix Icon -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1><i class="ri-restaurant-2-line"></i>Recipe Finder</h1>
+      </header>
+
+      <section id="input-box">
+        <form id="my-form">
+          <input type="text" placeholder="Search Recipe..." id="input" />
+          <input type="submit" value="Search" id="search" />
+        </form>
+      </section>
+
+      <section id="section">
+        <div class="empty-state">
+          <div class="bowl">
+            <i class="ri-bowl-line" id="bowl"></i>
+          </div>
+
+          <div class="search-detail">
+            <h2>Search a recipe to get started</h2>
+            <p>Find delicious recipe from around the world.</p>
+
+            <div class="try-these">
+              <h3>Try these:</h3>
+              <div class="dishes">
+                <div class="dish"><h4>Chicken</h4></div>
+                <div class="dish"><h4>Pizza</h4></div>
+                <div class="dish"><h4>Pasta</h4></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recipe Found State-->
+
+      <div class="recipe-box">
+        <div class="recipe-header">
+          <div class="recipe-image">
+            <img
+              src=" "
+              alt="recipe_img"
+              id="recipe-img"
+            />
+          </div>
+          <div class="recipe-name">
+            <h2 id="recipe-name-txt"></h2>
+            <div class="category">
+              <div class="c-1"></div>
+              <div class="c-2"></div>
+            </div>
+          </div>
+        </div>
+        <hr />
+        <div class="ingridents">
+          <h2 id="ing-txt">Ingrediants</h2>
+          <hr />
+
+          <div class="ingridents-list">
+            <!-- <div class="col-1">
+              <ul>
+                <li>Pizza dough</li>
+                <li>Tomato sauce</li>
+                <li>Mozzarella cheese</li>
+                <li>Olive oil</li>
+              </ul>
+            </div>
+            <div class="col-2">
+              <ul>
+                <li>Fresh basil</li>
+                <li>Oregano</li>
+                <li>Garlic</li>
+                <li>Onion</li>
+              </ul>
+            </div>
+            <div class="col-3">
+                <ul>
+                     <li>Bell peppers</li>
+  <li>Mushrooms</li>
+  <li>Black olives</li>
+  <li>Pepperoni</li>
+                </ul>
+            </div> -->
+          </div>
+        </div>
+        
+      </div>
+       <div class="buttons">
+   
+            <a href="#" id="a"> <button id="yt">
+                <i class="ri-youtube-fill yt"></i>
+                  Watch on YouTube</button></a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
